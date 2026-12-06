@@ -1,0 +1,23 @@
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f3fffa;
+  background: #062f35;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
