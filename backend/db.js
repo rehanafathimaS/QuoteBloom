@@ -3,7 +3,7 @@ const Database = require("better-sqlite3");
 const path = require("path");
 
 const db = new Database(
-  path.join(__dirname, "database", "quotes.db")
+  path.join(__dirname, "quotes.db")
 );
 
 db.prepare(`
